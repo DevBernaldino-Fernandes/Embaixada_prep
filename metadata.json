@@ -1,0 +1,6 @@
+{
+  "name": "Preparatório de Inglês - Segurança Embaixada EUA",
+  "description": "Aplicativo preparatório completo de inglês para o exame de admissão da equipe de segurança da Embaixada dos EUA em Cabo Verde, com questões simuladas, correção imediata, explicações contextuais, flashcards e áudio interativo (TTS).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
